@@ -1,0 +1,32 @@
+# Environment variables (SENSITIVE - never commit!)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.log
+*.pid
+
+# System files
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+*.skill
+dist/
+build/
